@@ -1,5 +1,5 @@
 # Presentation Script: Student Feedback Analyzer
-
+## Suhan Ali Khan , ERP - RU-26-02254
 ## 1. Introduction (what to say first)
 
 "Good morning everyone. My project is the **Student Feedback Analyzer**. It reads student feedback from a CSV file and tells us three things: how students rated the course, which words appear most in their comments, and whether the feedback is mostly positive, neutral or negative. I built it in **Python 3** using **Pandas** and **Matplotlib**."
